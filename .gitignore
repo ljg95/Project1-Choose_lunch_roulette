@@ -5,3 +5,36 @@
 *.map
 __dump_all.txt
 __dump.txt
+
+# 빌드 실패 등으로 생기는 덤프 파일 변형 (.__dump.txt 등)
+*dump*.txt
+*.hex
+*.lst
+*.d
+
+# 비밀 정보: 환경변수, 키, 인증서, 계정 정보
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials*
+*_secret*
+
+# IDE·디버거 개인 설정 (로컬 경로, ST-LINK 시리얼 번호 등이 들어감)
+.vscode/
+.idea/
+.settings/
+*.launch
+*.code-workspace
+.claude/settings.local.json
+
+# 로그
+*.log
+
+# OS가 만드는 파일
+Thumbs.db
+desktop.ini
+.DS_Store
